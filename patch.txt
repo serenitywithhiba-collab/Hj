@@ -1,0 +1,8 @@
+
+// === Domain Restriction Patch ===
+// Add this helper near top-level script:
+function canUseAdmin(email){
+  return email && email.toLowerCase().endsWith('@labhibalogique.com');
+}
+
+// Modify checkPIN() to also check domain using stored EMAIL or prompt.
